@@ -48,6 +48,18 @@
             });
             
             const [copied, setCopied] = useState(false);
+            const [uploading, setUploading] = useState(false);
+            const [uploadStatus, setUploadStatus] = useState('');
+            
+            // GitHub Settings - ให้ผู้ใช้กรอก
+            const [githubSettings, setGithubSettings] = useState({
+                token: '',
+                owner: 'scbeic',
+                repo: 'sharetarget2',
+                branch: 'main'
+            });
+            
+            const [showSettings, setShowSettings] = useState(false);
 
             const handleChange = (e) => {
                 const { name, value } = e.target;
